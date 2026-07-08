@@ -7,7 +7,6 @@ const app = express();
 const indexRouter = require('./routes/indexRouter')
 
 const PORT = process.env.PORT || 3000;
-const hostname = "localhost";
 const assetsPath = path.join(__dirname, "public");
 
 app.use(express.static(assetsPath));
@@ -20,7 +19,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use("/", indexRouter)
 
 
-app.listen(PORT, hostname, (error) => {
+app.listen(PORT, (error) => {
   if (error) {
     throw error;
   }
