@@ -1,4 +1,144 @@
+:root {
+  --background-color: #f6bd60;
+  --light-background-color: #fbe7c7;
+  --accent-color: #485c57;
+  --dark-accent-color: #1b2223;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
 body {
-  color: aquamarine;
-  background-color: dimgray;
+  background-color: var(--background-color);
+  font-size: 1.5em;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: var(--accent-color);
+}
+
+a {
+  color: var(--accent-color);
+}
+
+a:visited {
+  color: var(--dark-accent-color);
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5em;
+  margin-block: 40px 80px;
+}
+
+header h1 {
+  text-align: center;
+}
+
+header .post-button,
+button {
+  background-color: var(--accent-color);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+}
+
+.card-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card {
+  width: 70vw;
+  border-radius: 2vw;
+  background-color: var(--light-background-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+}
+
+.card h2 {
+  margin-block: 10px;
+}
+
+form {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+form label {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+form input,
+form textarea {
+  padding-left: 10px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: 1px solid var(--accent-color);
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+form input {
+  width: max(250px, 20vw);
+  height: 5vh;
+}
+
+form textarea {
+  padding-top: 10px;
+  width: max(250px, 20vw);
+  height: 30vh;
+}
+
+form button {
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 1.2em;
+}
+
+a.return {
+  display: block;
+  text-align: center;
+  width: 100%;
+}
+
+.message-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.message-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-block: 20px;
+}
+
+.message-header h2 {
+  width: 60vw;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--light-background-color);
+  margin-block: 20px;
+  padding: 30px 40px;
+  border-radius: 30px;
 }

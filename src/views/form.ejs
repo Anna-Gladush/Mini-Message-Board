@@ -1,7 +1,16 @@
-<form method="POST" action="/new">
-   <label for="messageUser">User name: </label>
-   <input type="text" name="messageUser" id="messageUser">
-   <label for="messageText">Message: </label>
-   <textarea name="messageText" id="messageText"></textarea>
-   <button type="submit">Submit</button>
-</form>
+<html>
+  <head>
+      <title>New Message: </title>
+      <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+   <a href="/" class="return">Return</a>
+   <form method="POST" action="/new">
+      <label for="messageUser">User name: </label>
+      <input type="text" name="messageUser" id="messageUser" placeholder="Enter your name">
+      <label for="messageText">Message: </label>
+      <textarea name="messageText" id="messageText" placeholder="Enter your message..."></textarea>
+      <button type="submit">Submit</button>
+   </form>
+  </body>
+</html>

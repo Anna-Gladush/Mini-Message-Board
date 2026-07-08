@@ -5,11 +5,15 @@
   </head>
   <body>
     <div class="message-container">
-      <h2>MESSAGE DETAILS</h2>
-      <a href="/"> Back </a>
-      <h1><%= message.user %></h1>
-      <p><%= message.text %></p>
-      <p><%= message.added %></p>
+      <div class="message-header">
+        <h2>MESSAGE DETAILS</h2>
+        <a href="/" class="return">Return</a>
+      </div>
+      <div class="message">
+        <h1><%= message.user %></h1>
+        <p><%= message.text %></p>
+        <p><%= message.added %></p>
+      </div>
     </div>
   </body>
 </html>
