@@ -6,8 +6,8 @@ const app = express();
 // ROUTES
 const indexRouter = require('./routes/indexRouter')
 
-const PORT = 8080;
-const hostname = 'localhost';
+const PORT = process.env.PORT || 3000;;
+const hostname = "0.0.0.0";
 const assetsPath = path.join(__dirname, "public");
 
 app.use(express.static(assetsPath));
